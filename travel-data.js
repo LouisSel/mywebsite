@@ -242,6 +242,21 @@ const holidays = [
       { name: "Kiel",         lat: 54.3251, lng: 10.1461, by: "boat", note: "", photos: [] },
     ],
   },
+  {
+    id: "morocco-2026",
+    country: "Morocco",
+    flag: "ma",
+    year: "2026",
+    stops: [
+      { name: "Casablanca",     lat: 33.3705, lng: -7.5822, by: "plane", note: "", photos: [] },
+      { name: "Marrakech",      lat: 31.6246, lng: -7.9878, by: "plane", note: "", photos: [] },
+      { name: "Casablanca",      lat: 33.3705, lng: -7.5822, by: "plane", note: "", photos: [] },
+      { name: "Ad - Dakhla",      lat: 23.7136, lng: -15.9295, by: "plane", note: "", photos: [] },
+      { name: "Dakhla Attitude",   lat: 23.8947, lng: -15.6763, note: "", photos: [] },
+      { name: "Ad - Dakhla",      lat: 23.7136, lng: -15.9295, note: "", photos: [] },
+      { name: "Casablanca",      lat: 33.3705, lng: -7.5822, by: "plane", note: "", photos: [] },
+    ],
+  },
 ];
 
 // ========== Other countries I've been to ==========
@@ -268,7 +283,6 @@ const otherVisitedCountries = [
 //              the world map (a country you've already been to stays green).
 //              Leave it empty ([]) until you know.
 const plannedTrips = [
-  { name: "Morocco",               year: "2026", countries: ["ma"] },
   { name: "Soelden",               year: "2026", countries: ["at"] },
   { name: "Mauritania",            year: "2027", countries: ["mr"] },
   { name: "Safari through Africa", year: "2027", countries: [""] },
